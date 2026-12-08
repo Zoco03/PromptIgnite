@@ -66,21 +66,23 @@ export const RequestsAndNegotiationView: React.FC = () => {
   };
 
   const handleJoinLive = (requestId: string) => {
-    const live = liveSessions.find(s => s.requestId === requestId);
+    const live = liveSessions.find(s => s.requestId === requestId || s.id === requestId);
     if (live) {
       setActiveLiveSessionId(live.id);
-      setCurrentTab('live_room');
+    } else {
+      setActiveLiveSessionId(requestId);
     }
+    setCurrentTab('live_room');
   };
 
   return (
-    <div className="space-y-8 pb-16">
+    <div className="max-w-[1440px] mx-auto px-6 sm:px-8 md:px-12 py-8 space-y-8 pb-16">
       
       {/* Header */}
       <div className="border-b border-hairline pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-mute mb-2">
-            <span>MULTI-ROUND NEGOTIATION & ESCROW WORKFLOW (PRD 3.6)</span>
+            <span>SESSION REQUESTS</span>
           </div>
           <h1 className="font-display text-4xl sm:text-6xl text-ink uppercase tracking-tight">
             SESSION REQUESTS & ESCROW

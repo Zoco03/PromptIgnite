@@ -110,13 +110,13 @@ export const SkillManagerView: React.FC = () => {
   };
 
   return (
-    <div className="space-y-10 pb-16">
+    <div className="max-w-[1440px] mx-auto px-6 sm:px-8 md:px-12 py-8 space-y-8 pb-16">
       
       {/* Header */}
       <div className="border-b border-hairline pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-mute mb-2">
-            <span>PEER TEACHER ONBOARDING & VERIFICATION (PRD 3.2)</span>
+            <span>SKILL VERIFICATION</span>
           </div>
           <h1 className="font-display text-4xl sm:text-6xl text-ink uppercase tracking-tight">
             MY SKILLS & VERIFICATION CHALLENGES
@@ -479,7 +479,7 @@ export const SkillManagerView: React.FC = () => {
               ) : (
                 <div className="bg-soft-cloud border border-hairline p-5 text-left">
                   <p className="text-xs text-mute">
-                    Per PRD 3.2 rules, failed attempts have a 24-hour review cooldown. You can review course material, check question explanations, and re-attempt tomorrow.
+                    Failed attempts have a 24-hour review cooldown. Review the material and try again tomorrow.
                   </p>
                 </div>
               )}
@@ -609,7 +609,7 @@ export const SkillManagerView: React.FC = () => {
         <Modal
           isOpen={isUploadCertModalOpen}
           onClose={() => setIsUploadCertModalOpen(false)}
-          title="UPLOAD VERIFIED CERTIFICATE (PRD 3.3)"
+          title="UPLOAD CERTIFICATE"
           subtitle="Upload credential proofs for Department Faculty audit"
           maxWidth="lg"
         >

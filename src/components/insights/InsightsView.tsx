@@ -20,12 +20,12 @@ export const InsightsView: React.FC = () => {
   };
 
   return (
-    <div className="space-y-10 pb-16">
+    <div className="max-w-[1440px] mx-auto px-6 sm:px-8 md:px-12 py-8 space-y-8 pb-16">
       
       {/* Header */}
       <div className="border-b border-hairline pb-6">
         <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-mute mb-2">
-          <span>AI RECOMMENDATIONS & CAMPUS GRAPH (PRD 3.15)</span>
+          <span>SKILL INSIGHTS</span>
         </div>
         <h1 className="font-display text-4xl sm:text-6xl text-ink uppercase tracking-tight">
           RECOMMENDATIONS & LEARNING INSIGHTS
